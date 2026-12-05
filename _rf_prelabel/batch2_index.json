@@ -1,0 +1,1246 @@
+[
+ {
+  "id": 1,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "stock-photo-workers-on-suspended-scaffolding-renovate-a-high-block-of-flats-2157509873_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/stock-photo-workers-on-suspended-scaffolding-renovate-a-high-block-of-flats-2157509873_jpg.rf.49604b68c8f53d155f2240992132de78.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/stock-photo-workers-on-suspended-scaffolding-renovate-a-high-block-of-flats-2157509873_jpg.rf.49604b68c8f53d155f2240992132de78.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 2,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "500_F_536113077_ZgPxciBhhCaJr4TWmE4yZgq6K741624e_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/test/images/500_F_536113077_ZgPxciBhhCaJr4TWmE4yZgq6K741624e_jpg.rf.b165c0ecf85816807343100b18c0eae6.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/test/labels/500_F_536113077_ZgPxciBhhCaJr4TWmE4yZgq6K741624e_jpg.rf.b165c0ecf85816807343100b18c0eae6.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 3,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "istockphoto-959504314-1024x1024_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/istockphoto-959504314-1024x1024_jpg.rf.510524fa2f4832bc3a082b3e7c329a01.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/istockphoto-959504314-1024x1024_jpg.rf.510524fa2f4832bc3a082b3e7c329a01.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 4,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "suspended-construction-craddle-near-wall-260nw-1616251489_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/suspended-construction-craddle-near-wall-260nw-1616251489_jpg.rf.57f9357983488649de3be2e9d25a4b58.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/suspended-construction-craddle-near-wall-260nw-1616251489_jpg.rf.57f9357983488649de3be2e9d25a4b58.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 5,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "Suspended-Scaffold-Basics-Rigging-and-Operating-Procedures_mp4-601_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/Suspended-Scaffold-Basics-Rigging-and-Operating-Procedures_mp4-601_jpg.rf.43178ba200a278fce6f923f186b100fd.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/Suspended-Scaffold-Basics-Rigging-and-Operating-Procedures_mp4-601_jpg.rf.43178ba200a278fce6f923f186b100fd.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 6,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "658845188_mp4-739_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/658845188_mp4-739_jpg.rf.5db80a6667b4c18646e858b409917c1b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/658845188_mp4-739_jpg.rf.5db80a6667b4c18646e858b409917c1b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 7,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "istockphoto-1308479040-640_adpp_is_mp4-0_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/istockphoto-1308479040-640_adpp_is_mp4-0_jpg.rf.428d018f15eb0aee0e0d631d671d007b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/istockphoto-1308479040-640_adpp_is_mp4-0_jpg.rf.428d018f15eb0aee0e0d631d671d007b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 8,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "ToolBox-Talk_-Suspended-Scaffold-Trainings_mp4-95_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/ToolBox-Talk_-Suspended-Scaffold-Trainings_mp4-95_jpg.rf.74a56ddfdf648f9adbe29e5a31087417.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/ToolBox-Talk_-Suspended-Scaffold-Trainings_mp4-95_jpg.rf.74a56ddfdf648f9adbe29e5a31087417.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 9,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "Low-Cost-zlp-630kg-800kg-electric-suspended-scaffold-suspended-platform-cradle-gondola_mp4-11_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/Low-Cost-zlp-630kg-800kg-electric-suspended-scaffold-suspended-platform-cradle-gondola_mp4-11_jpg.rf.7518826ea3f742e0e9bc50e2ae91e456.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/Low-Cost-zlp-630kg-800kg-electric-suspended-scaffold-suspended-platform-cradle-gondola_mp4-11_jpg.rf.7518826ea3f742e0e9bc50e2ae91e456.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 10,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "Suspended-Scaffold_mp4-26_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/test/images/Suspended-Scaffold_mp4-26_jpg.rf.409294aaeb7bd015b4b9d22561e4122f.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/test/labels/Suspended-Scaffold_mp4-26_jpg.rf.409294aaeb7bd015b4b9d22561e4122f.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 11,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "istockphoto-1355217687-1024x1024_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/istockphoto-1355217687-1024x1024_jpg.rf.0820ed798407b558993cb200eac4ffc7.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/istockphoto-1355217687-1024x1024_jpg.rf.0820ed798407b558993cb200eac4ffc7.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 12,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "How-to-use-the-suspended-platform-correctly_mp4-35_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/How-to-use-the-suspended-platform-correctly_mp4-35_jpg.rf.244e3efe2f8416a344523922a6adb7c3.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/How-to-use-the-suspended-platform-correctly_mp4-35_jpg.rf.244e3efe2f8416a344523922a6adb7c3.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 13,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "workers-suspended-on-scaffold-high-260nw-8182558_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/test/images/workers-suspended-on-scaffold-high-260nw-8182558_jpg.rf.58b8ca8bf87ff40fbd4915378871a33e.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/test/labels/workers-suspended-on-scaffold-high-260nw-8182558_jpg.rf.58b8ca8bf87ff40fbd4915378871a33e.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 14,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "d4emtg_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/d4emtg_jpg.rf.04bbfd0d2c195ca659d5705cc2f32223.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/d4emtg_jpg.rf.04bbfd0d2c195ca659d5705cc2f32223.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 15,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "658845188_mp4-32_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/658845188_mp4-32_jpg.rf.199e9204a1678a8bbe6eb3c5a1489fc9.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/658845188_mp4-32_jpg.rf.199e9204a1678a8bbe6eb3c5a1489fc9.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 16,
+  "dataset": "rf_mks",
+  "group": "護欄＋懸吊式施工架",
+  "base": "ALBA-MACREL-GROUP-ELECTRIC-HANGING-SCAFFOLDING_mp4-29_jpg",
+  "classes": [
+   "Guardrail",
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/valid/images/ALBA-MACREL-GROUP-ELECTRIC-HANGING-SCAFFOLDING_mp4-29_jpg.rf.e35e77a48bc47aac7b1a875da8813538.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/valid/labels/ALBA-MACREL-GROUP-ELECTRIC-HANGING-SCAFFOLDING_mp4-29_jpg.rf.e35e77a48bc47aac7b1a875da8813538.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 17,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "2pm17tk_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/2pm17tk_jpg.rf.0ceb0733393ac78e3e3ce00625ca6912.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/2pm17tk_jpg.rf.0ceb0733393ac78e3e3ce00625ca6912.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 18,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "658845188_mp4-624_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/test/images/658845188_mp4-624_jpg.rf.9e6f1485ed467db41d2597da62c95443.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/test/labels/658845188_mp4-624_jpg.rf.9e6f1485ed467db41d2597da62c95443.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 19,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "StantecRescueVIDEO_video_mp4-25_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/StantecRescueVIDEO_video_mp4-25_jpg.rf.07f925bc76c2b6df249c3c8f17fae14f.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/StantecRescueVIDEO_video_mp4-25_jpg.rf.07f925bc76c2b6df249c3c8f17fae14f.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 20,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "75583040_972841926390820_3811692559332278272_n-1-_mp4-1_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/75583040_972841926390820_3811692559332278272_n-1-_mp4-1_jpg.rf.3e36cda54eb990a67dae549591e4888d.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/75583040_972841926390820_3811692559332278272_n-1-_mp4-1_jpg.rf.3e36cda54eb990a67dae549591e4888d.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 21,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "StantecRescueVIDEO_video_mp4-115_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/test/images/StantecRescueVIDEO_video_mp4-115_jpg.rf.c847d7efae326b06068e2c92a00ba099.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/test/labels/StantecRescueVIDEO_video_mp4-115_jpg.rf.c847d7efae326b06068e2c92a00ba099.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 22,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "658845188_mp4-612_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/valid/images/658845188_mp4-612_jpg.rf.e3664cc8abc19745f249b5fdc6823e91.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/valid/labels/658845188_mp4-612_jpg.rf.e3664cc8abc19745f249b5fdc6823e91.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 23,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "Spider-Scaffolding-Fall-Protection-Solutions-Suspended-Staging-and-Swingstage_mp4-115_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/Spider-Scaffolding-Fall-Protection-Solutions-Suspended-Staging-and-Swingstage_mp4-115_jpg.rf.81770de61cfb13f9647b05f2f8b9ed92.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/Spider-Scaffolding-Fall-Protection-Solutions-Suspended-Staging-and-Swingstage_mp4-115_jpg.rf.81770de61cfb13f9647b05f2f8b9ed92.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 24,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "suspended-construction-cradle-on-background-600w-1667377297_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/suspended-construction-cradle-on-background-600w-1667377297_jpg.rf.51deaa7a3bd0feb5d3085ccbff4e0a3f.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/suspended-construction-cradle-on-background-600w-1667377297_jpg.rf.51deaa7a3bd0feb5d3085ccbff4e0a3f.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 25,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "suspension139_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/suspension139_jpg.rf.1e92cae02fea74fd1cf8bae66ead18aa.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/suspension139_jpg.rf.1e92cae02fea74fd1cf8bae66ead18aa.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 26,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "Suspended-Scaffold-101_mp4-106_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/Suspended-Scaffold-101_mp4-106_jpg.rf.1b7763c7907d12b1e25c02333bce31fa.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/Suspended-Scaffold-101_mp4-106_jpg.rf.1b7763c7907d12b1e25c02333bce31fa.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 27,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "suspended-construction-craddle-near-wall-hightower-residentaial-building-glass-metal-modern-facade-site-engineering-urban-219752353_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/test/images/suspended-construction-craddle-near-wall-hightower-residentaial-building-glass-metal-modern-facade-site-engineering-urban-219752353_jpg.rf.81f111a8ccf3b27638c9100aa6be15d8.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/test/labels/suspended-construction-craddle-near-wall-hightower-residentaial-building-glass-metal-modern-facade-site-engineering-urban-219752353_jpg.rf.81f111a8ccf3b27638c9100aa6be15d8.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 28,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "marcsscr_clip_mp4-12_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/marcsscr_clip_mp4-12_jpg.rf.0f3fee75b828ce6b1a3996c38905cb8b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/marcsscr_clip_mp4-12_jpg.rf.0f3fee75b828ce6b1a3996c38905cb8b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 29,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "suspension7_jpeg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/valid/images/suspension7_jpeg.rf.9df1bf4e4bc2607a9d8d865860ed8793.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/valid/labels/suspension7_jpeg.rf.9df1bf4e4bc2607a9d8d865860ed8793.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 30,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "marcsscr_clip_mp4-3_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/marcsscr_clip_mp4-3_jpg.rf.4f694f0c118b226a9eba8b6dcd5cd9d4.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/marcsscr_clip_mp4-3_jpg.rf.4f694f0c118b226a9eba8b6dcd5cd9d4.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 31,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "658845188_mp4-506_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/658845188_mp4-506_jpg.rf.027a1a5d66479cc627bf43f500b4083c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/658845188_mp4-506_jpg.rf.027a1a5d66479cc627bf43f500b4083c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 32,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "suspension121_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/suspension121_jpg.rf.0ed5a4d81c1824aa86a5359d3eb306ed.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/suspension121_jpg.rf.0ed5a4d81c1824aa86a5359d3eb306ed.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 33,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "658845188_mp4-593_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/658845188_mp4-593_jpg.rf.8dafa284bd605e92248907a94a0d719d.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/658845188_mp4-593_jpg.rf.8dafa284bd605e92248907a94a0d719d.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 34,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "suspension137_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/suspension137_jpg.rf.324fc3211abc2909429b2078e1b76ae0.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/suspension137_jpg.rf.324fc3211abc2909429b2078e1b76ae0.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 35,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "Spider-Scaffolding-Fall-Protection-Solutions-Suspended-Staging-and-Swingstage_mp4-10_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/valid/images/Spider-Scaffolding-Fall-Protection-Solutions-Suspended-Staging-and-Swingstage_mp4-10_jpg.rf.42fd041b1fae51092560c1c7d5244324.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/valid/labels/Spider-Scaffolding-Fall-Protection-Solutions-Suspended-Staging-and-Swingstage_mp4-10_jpg.rf.42fd041b1fae51092560c1c7d5244324.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 36,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "75583040_972841926390820_3811692559332278272_n-1-_mp4-4_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/75583040_972841926390820_3811692559332278272_n-1-_mp4-4_jpg.rf.524a4c847af2061db8940b5539120520.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/75583040_972841926390820_3811692559332278272_n-1-_mp4-4_jpg.rf.524a4c847af2061db8940b5539120520.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 37,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "658845188_mp4-126_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/valid/images/658845188_mp4-126_jpg.rf.e9b7f9002d01ca89858bed731332229d.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/valid/labels/658845188_mp4-126_jpg.rf.e9b7f9002d01ca89858bed731332229d.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 38,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "658845188_mp4-166_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/658845188_mp4-166_jpg.rf.17aca4d0c58ce019dd24c68feb346bbd.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/658845188_mp4-166_jpg.rf.17aca4d0c58ce019dd24c68feb346bbd.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 39,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "658845188_mp4-740_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/valid/images/658845188_mp4-740_jpg.rf.12680416d2cb393661f7fe174866a50f.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/valid/labels/658845188_mp4-740_jpg.rf.12680416d2cb393661f7fe174866a50f.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 40,
+  "dataset": "rf_mks",
+  "group": "只有懸吊式施工架",
+  "base": "suspended-cradle-works-facade-skyscraper-260nw-2056023494_jpg",
+  "classes": [
+   "Suspension_scaffold"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/suspended-cradle-works-facade-skyscraper-260nw-2056023494_jpg.rf.649aeddec730faf4e723be7b5995fb9f.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/suspended-cradle-works-facade-skyscraper-260nw-2056023494_jpg.rf.649aeddec730faf4e723be7b5995fb9f.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 41,
+  "dataset": "rf_mks",
+  "group": "人員＋安全帶",
+  "base": "3600-117-_jpg",
+  "classes": [
+   "human",
+   "safety-harness"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/3600-117-_jpg.rf.025d45440e8cce750e8f4f37e8991bb3.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/3600-117-_jpg.rf.025d45440e8cce750e8f4f37e8991bb3.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 42,
+  "dataset": "rf_mks",
+  "group": "人員＋安全帶",
+  "base": "3600-92-_jpg",
+  "classes": [
+   "human",
+   "safety-harness"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/3600-92-_jpg.rf.3e3b23737f90b4a0c75aeb596bb0c66d.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/3600-92-_jpg.rf.3e3b23737f90b4a0c75aeb596bb0c66d.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 43,
+  "dataset": "rf_mks",
+  "group": "人員＋安全帶",
+  "base": "4100-5-_jpg",
+  "classes": [
+   "human",
+   "safety-harness"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/test/images/4100-5-_jpg.rf.d6d03c99bc83ad24af56a6fe18427677.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/test/labels/4100-5-_jpg.rf.d6d03c99bc83ad24af56a6fe18427677.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 44,
+  "dataset": "rf_mks",
+  "group": "人員＋安全帶",
+  "base": "4300-33-_jpg",
+  "classes": [
+   "human",
+   "safety-harness"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/test/images/4300-33-_jpg.rf.9228e8cc533c710e03b7452eb3a895d7.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/test/labels/4300-33-_jpg.rf.9228e8cc533c710e03b7452eb3a895d7.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 45,
+  "dataset": "rf_mks",
+  "group": "人員＋安全帶",
+  "base": "3600-91-_jpg",
+  "classes": [
+   "human",
+   "safety-harness"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/test/images/3600-91-_jpg.rf.89be1cb2a6de65d61cd8401853a580eb.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/test/labels/3600-91-_jpg.rf.89be1cb2a6de65d61cd8401853a580eb.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 46,
+  "dataset": "rf_mks",
+  "group": "人員＋安全帶",
+  "base": "4300-34-_jpg",
+  "classes": [
+   "human",
+   "safety-harness"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/4300-34-_jpg.rf.c3416e27392672aa19e88582c3c35c9c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/4300-34-_jpg.rf.c3416e27392672aa19e88582c3c35c9c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 47,
+  "dataset": "rf_mks",
+  "group": "人員＋安全帶",
+  "base": "4900-71-_jpg",
+  "classes": [
+   "human",
+   "safety-harness"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/test/images/4900-71-_jpg.rf.60adfce7126aff57c905c21f13416911.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/test/labels/4900-71-_jpg.rf.60adfce7126aff57c905c21f13416911.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 48,
+  "dataset": "rf_mks",
+  "group": "人員＋安全帶",
+  "base": "1900-25-_jpg",
+  "classes": [
+   "human",
+   "safety-harness"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mks/train/images/1900-25-_jpg.rf.22fd719eacfe192a3f84d3a3abf1a305.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mks/train/labels/1900-25-_jpg.rf.22fd719eacfe192a3f84d3a3abf1a305.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 49,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_16455251_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_without_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_16455251_jpg.rf.c083bcf6c9f1900dd608872da121ce8b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_16455251_jpg.rf.c083bcf6c9f1900dd608872da121ce8b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 50,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_16473270_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_without_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_16473270_jpg.rf.cc72c374cf55d78866dc753c56e531dc.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_16473270_jpg.rf.cc72c374cf55d78866dc753c56e531dc.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 51,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "485_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_with_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/485_jpg.rf.bf4fea23272c3306c8d6a3fda90e4305.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/485_jpg.rf.bf4fea23272c3306c8d6a3fda90e4305.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 52,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_163454046_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_with_helmet",
+   "worker_without_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/valid/images/20220906_163454046_jpg.rf.fed0364a389dc55a20b090d3b0d9b4af.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/valid/labels/20220906_163454046_jpg.rf.fed0364a389dc55a20b090d3b0d9b4af.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 53,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_16455272_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_without_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_16455272_jpg.rf.f1adfaec83c329eca60609116803be0a.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_16455272_jpg.rf.f1adfaec83c329eca60609116803be0a.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 54,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_163454240_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_with_helmet",
+   "worker_without_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_163454240_jpg.rf.5995c3143d45a38b049ad8092560180c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_163454240_jpg.rf.5995c3143d45a38b049ad8092560180c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 55,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_16455226_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_without_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_16455226_jpg.rf.bf6a2faac0612fa5da63bf693b1ea8ca.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_16455226_jpg.rf.bf6a2faac0612fa5da63bf693b1ea8ca.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 56,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_163454152_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_with_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_163454152_jpg.rf.83d6ac0fe4e336e6baf10f64ecf5b3e6.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_163454152_jpg.rf.83d6ac0fe4e336e6baf10f64ecf5b3e6.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 57,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_163454055_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_with_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_163454055_jpg.rf.6035008d149e71c19567cc698e3743bb.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_163454055_jpg.rf.6035008d149e71c19567cc698e3743bb.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 58,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_163454073_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_with_helmet",
+   "worker_without_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_163454073_jpg.rf.5bb9c8f23179974dee9e48d54810674c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_163454073_jpg.rf.5bb9c8f23179974dee9e48d54810674c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 59,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "476_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_without_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/valid/images/476_jpg.rf.030e40b73c04437dac04a63d9f25a5c4.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/valid/labels/476_jpg.rf.030e40b73c04437dac04a63d9f25a5c4.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 60,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_163454251_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_with_helmet",
+   "worker_without_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_163454251_jpg.rf.35309cb591a63e8ae01c698ef3c29ed5.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_163454251_jpg.rf.35309cb591a63e8ae01c698ef3c29ed5.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 61,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_16473204_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_without_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/valid/images/20220906_16473204_jpg.rf.8777e0d781f77d55dbd0419a214f576b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/valid/labels/20220906_16473204_jpg.rf.8777e0d781f77d55dbd0419a214f576b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 62,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_16473254_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_without_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_16473254_jpg.rf.f7e356e92431f6ce9cccf679c6a0db90.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_16473254_jpg.rf.f7e356e92431f6ce9cccf679c6a0db90.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 63,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "463_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_with_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/463_jpg.rf.a27156248dfcca33e198e628811fb94c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/463_jpg.rf.a27156248dfcca33e198e628811fb94c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 64,
+  "dataset": "rf_mobscaf",
+  "group": "移動式施工架有外伸腳架、無缺護欄標註",
+  "base": "20220906_163454056_jpg",
+  "classes": [
+   "mobile_scaffold_outtrigger",
+   "worker_with_helmet"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_163454056_jpg.rf.939735a0df4842741d7fa03af01aa5ae.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_163454056_jpg.rf.939735a0df4842741d7fa03af01aa5ae.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 65,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_141_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/test/images/ladder_141_jpg.rf.0119bf06c1da206f509bf35fd526cb92.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/test/labels/ladder_141_jpg.rf.0119bf06c1da206f509bf35fd526cb92.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 66,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_184_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_184_jpg.rf.6644ee39c867221dfe18330e21def95c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_184_jpg.rf.6644ee39c867221dfe18330e21def95c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 67,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_178_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_178_jpg.rf.f33c74a464d91cf921ca884ab97421ac.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_178_jpg.rf.f33c74a464d91cf921ca884ab97421ac.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 68,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_020_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_020_jpg.rf.d22c09a3bc97889513139fbfee2bc42a.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_020_jpg.rf.d22c09a3bc97889513139fbfee2bc42a.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 69,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_223_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_223_jpg.rf.02a5183829d47097e6cd25ac53921751.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_223_jpg.rf.02a5183829d47097e6cd25ac53921751.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 70,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_017_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_017_jpg.rf.cb41ec632a518e80c5cc39db9557a81c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_017_jpg.rf.cb41ec632a518e80c5cc39db9557a81c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 71,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_177_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/valid/images/ladder_177_jpg.rf.abe239817e81ed5932b855087b08f248.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/valid/labels/ladder_177_jpg.rf.abe239817e81ed5932b855087b08f248.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 72,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_199_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/test/images/ladder_199_jpg.rf.2939d8b361af5f2f3aeed0a066f33ed1.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/test/labels/ladder_199_jpg.rf.2939d8b361af5f2f3aeed0a066f33ed1.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 73,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_189_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_189_jpg.rf.3c05a4167b1344c98335a9768c937083.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_189_jpg.rf.3c05a4167b1344c98335a9768c937083.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 74,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_005_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_005_jpg.rf.e32c3193df2568f1099dc9f57985ea50.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_005_jpg.rf.e32c3193df2568f1099dc9f57985ea50.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 75,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_153_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/valid/images/ladder_153_jpg.rf.0f480cea4af8f02899f0bb1926d400fb.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/valid/labels/ladder_153_jpg.rf.0f480cea4af8f02899f0bb1926d400fb.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 76,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_058_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_058_jpg.rf.bfcc14fbb507f5866a1ea31a19aa309f.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_058_jpg.rf.bfcc14fbb507f5866a1ea31a19aa309f.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 77,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_193_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_193_jpg.rf.7f97af81a3f8d048d84209d22f7acb06.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_193_jpg.rf.7f97af81a3f8d048d84209d22f7acb06.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 78,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_190_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_190_jpg.rf.9692b8b53ff63312aa70fa2097dc9cfe.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_190_jpg.rf.9692b8b53ff63312aa70fa2097dc9cfe.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 79,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_128_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/valid/images/ladder_128_jpg.rf.13f4d48db0d1f8fc7daabb3ba28acfa6.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/valid/labels/ladder_128_jpg.rf.13f4d48db0d1f8fc7daabb3ba28acfa6.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 80,
+  "dataset": "rf_ladder",
+  "group": "ladder_safe",
+  "base": "ladder_066_jpg",
+  "classes": [
+   "ladder_safe"
+  ],
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_066_jpg.rf.8e855ac94bda2e4a543a2a0dc0e27436.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_066_jpg.rf.8e855ac94bda2e4a543a2a0dc0e27436.txt",
+  "size": [
+   640,
+   640
+  ]
+ }
+]

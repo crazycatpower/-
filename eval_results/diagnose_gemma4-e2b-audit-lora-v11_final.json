@@ -1,0 +1,1714 @@
+{
+ "adapter": "gemma4-e2b-audit-lora-v11/final",
+ "data_dir": "finetune_data_v11",
+ "skipped": {},
+ "rows": [
+  {
+   "split": "train",
+   "image": "gov_tc_roof_restore_p004_01.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.38687586784362793,
+   "compliant_top1_ok": true,
+   "decide_loss": 4.685981273651123,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.003506750050467152,
+    "compliant": 0.38687586784362793,
+    "item_rest": 0.0039377650124374775,
+    "item_decide": 4.685981273651123,
+    "result": 0.028483141746991035
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn68228d_sn2665329000728-1.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.38687384128570557,
+   "compliant_top1_ok": true,
+   "decide_loss": 7.047848701477051,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0011560822344098337,
+    "compliant": 0.38687384128570557,
+    "item_rest": 0.016126697071854323,
+    "item_decide": 7.047848701477051,
+    "result": 0.014616545276505978
+   }
+  },
+  {
+   "split": "train",
+   "image": "ov0157.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.47407788038253784,
+   "compliant_top1_ok": true,
+   "decide_loss": 4.88332986831665,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.002014904260574626,
+    "compliant": 0.47407788038253784,
+    "item_rest": 0.005189934926264073,
+    "item_decide": 4.88332986831665,
+    "result": 0.05753249932872172
+   }
+  },
+  {
+   "split": "train",
+   "image": "ntpc_fall_p007_140.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.14267994463443756,
+   "compliant_top1_ok": true,
+   "decide_loss": 6.34580135345459,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0028292969307620475,
+    "compliant": 0.14267994463443756,
+    "item_rest": 0.011789347682622076,
+    "item_decide": 6.34580135345459,
+    "result": 0.027628343016903482
+   }
+  },
+  {
+   "split": "train",
+   "image": "ntpc_fall_p009_150.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.4740775227546692,
+   "compliant_top1_ok": true,
+   "decide_loss": 3.953859567642212,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0004720319449265591,
+    "compliant": 0.4740775227546692,
+    "item_rest": 0.028348121920958036,
+    "item_decide": 3.953859567642212,
+    "result": 0.01741161757193219
+   }
+  },
+  {
+   "split": "train",
+   "image": "ov0123.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.6931478977203369,
+   "compliant_top1_ok": false,
+   "decide_loss": 4.946691036224365,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0013560358506765624,
+    "compliant": 0.6931478977203369,
+    "item_rest": 0.007130095778748569,
+    "item_decide": 4.946691036224365,
+    "result": 0.1768284490855573
+   }
+  },
+  {
+   "split": "train",
+   "image": "wc0145.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.17975102365016937,
+   "compliant_top1_ok": true,
+   "decide_loss": 7.625580787658691,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0014791590500315976,
+    "compliant": 0.17975102365016937,
+    "item_rest": 0.0200032737851501,
+    "item_decide": 7.625580787658691,
+    "result": 0.16449227652726853
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn67199d_sn2611299001158-1.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.22541452944278717,
+   "compliant_top1_ok": true,
+   "decide_loss": 3.6445977687835693,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0009344779966223232,
+    "compliant": 0.22541452944278717,
+    "item_rest": 0.028862781551196814,
+    "item_decide": 3.6445977687835693,
+    "result": 0.15162486435655828
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p028_6923.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.16022542119026184,
+   "compliant_top1_ok": true,
+   "decide_loss": 4.103090286254883,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.001957247173925857,
+    "compliant": 0.16022542119026184,
+    "item_rest": 0.004477717157498784,
+    "item_decide": 4.103090286254883,
+    "result": 0.014466167221427803
+   }
+  },
+  {
+   "split": "train",
+   "image": "ox0003.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.05488952621817589,
+   "compliant_top1_ok": true,
+   "decide_loss": 5.411618232727051,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.00048186820389122746,
+    "compliant": 0.05488952621817589,
+    "item_rest": 0.0065248555894754645,
+    "item_decide": 5.411618232727051,
+    "result": 0.14737761815681202
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p005_6822.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.25193044543266296,
+   "compliant_top1_ok": true,
+   "decide_loss": 6.548416614532471,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.000830344134220932,
+    "compliant": 0.25193044543266296,
+    "item_rest": 0.005786810549863741,
+    "item_decide": 6.548416614532471,
+    "result": 0.040982925903305246
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn67155d_sn260644112866-2.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.28115129470825195,
+   "compliant_top1_ok": true,
+   "decide_loss": 4.103002071380615,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.002460024708611286,
+    "compliant": 0.28115129470825195,
+    "item_rest": 0.004899119282185449,
+    "item_decide": 4.103002071380615,
+    "result": 0.07910849682931834
+   }
+  },
+  {
+   "split": "train",
+   "image": "ov0116.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.6326001286506653,
+   "compliant_top1_ok": true,
+   "decide_loss": 3.6424953937530518,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0016907543732875593,
+    "compliant": 0.6326001286506653,
+    "item_rest": 0.0030594232684961753,
+    "item_decide": 3.6424953937530518,
+    "result": 0.0783124284582502
+   }
+  },
+  {
+   "split": "train",
+   "image": "ntpc_fall_p011_164.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.34844568371772766,
+   "compliant_top1_ok": true,
+   "decide_loss": 3.4319522380828857,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0033360397577142623,
+    "compliant": 0.34844568371772766,
+    "item_rest": 0.02118005332735562,
+    "item_decide": 3.4319522380828857,
+    "result": 0.020329779719006617
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn67155d_sn260644112866-2.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.28115129470825195,
+   "compliant_top1_ok": true,
+   "decide_loss": 4.103002071380615,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.002460024708611286,
+    "compliant": 0.28115129470825195,
+    "item_rest": 0.004899119282185449,
+    "item_decide": 4.103002071380615,
+    "result": 0.07910849682931834
+   }
+  },
+  {
+   "split": "train",
+   "image": "ntpc_fall_p006_122.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.2811543345451355,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 1.5232267666457726e-06,
+    "compliant": 0.2811543345451355
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn67257d_sn2616539000657-1.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.31326261162757874,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 1.6410022453783313e-05,
+    "compliant": 0.31326261162757874
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p018_6896.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.7575990557670593,
+   "compliant_top1_ok": false,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 1.9073417926544305e-06,
+    "compliant": 0.7575990557670593
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn67106d_sn2602539000596-1.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.34844744205474854,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 6.026569495689829e-06,
+    "compliant": 0.34844744205474854
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn65243d_sn2516519001159-1.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.3484455943107605,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 1.708660641320926e-06,
+    "compliant": 0.3484455943107605
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p046_6968.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.17974555492401123,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 5.629241522658251e-05,
+    "compliant": 0.17974555492401123
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p077_7094.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.6325996518135071,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 4.317978822301585e-06,
+    "compliant": 0.6325996518135071
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p087_7117.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.9740776419639587,
+   "compliant_top1_ok": false,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 6.543154578745695e-06,
+    "compliant": 0.9740776419639587
+   }
+  },
+  {
+   "split": "train",
+   "image": "ntpc_fall_p009_151.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.5231249928474426,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 3.0464359686751172e-06,
+    "compliant": 0.5231249928474426
+   }
+  },
+  {
+   "split": "train",
+   "image": "ntpc_fall_p007_141.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.9740809202194214,
+   "compliant_top1_ok": false,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 4.4636890253160445e-06,
+    "compliant": 0.9740809202194214
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p031_6928.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.31326451897621155,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 1.2715631783066783e-06,
+    "compliant": 0.31326451897621155
+   }
+  },
+  {
+   "split": "train",
+   "image": "ntpc_fall_p033_358.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.16022653877735138,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 1.1126184568234344e-06,
+    "compliant": 0.16022653877735138
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p063_7046.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.825941264629364,
+   "compliant_top1_ok": false,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 5.9603591656317194e-06,
+    "compliant": 0.825941264629364
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn67207d_sn2611639000597-1.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.47407782077789307,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 3.6159967496334703e-06,
+    "compliant": 0.47407782077789307
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_kh_roof_photos_p002_29.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.4740784764289856,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 2.476891618622782e-06,
+    "compliant": 0.4740784764289856
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_kh_roof_photos_p001_25.jpg",
+   "gold": "1.03",
+   "compliant_loss": 0.2811521887779236,
+   "compliant_top1_ok": true,
+   "decide_loss": 6.696691513061523,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.011561656245905204,
+    "compliant": 0.2811521887779236,
+    "item_rest": 0.13484687924632557,
+    "item_decide": 6.696691513061523,
+    "result": 0.03621170292790339
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tp_fall_prevent_p008_01.jpg",
+   "gold": "1.03",
+   "compliant_loss": 0.2811513841152191,
+   "compliant_top1_ok": true,
+   "decide_loss": 8.808769226074219,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0012515903346811779,
+    "compliant": 0.2811513841152191,
+    "item_rest": 0.1264918128024016,
+    "item_decide": 8.808769226074219,
+    "result": 0.021144569402713385
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_kh_roof_photos_p001_02.jpg",
+   "gold": "1.03",
+   "compliant_loss": 0.25193580985069275,
+   "compliant_top1_ok": true,
+   "decide_loss": 6.454900741577148,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0024694811315061965,
+    "compliant": 0.25193580985069275,
+    "item_rest": 0.12372238361697804,
+    "item_decide": 6.454900741577148,
+    "result": 0.042470980964571935
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tp_fall_prevent_p008_01.jpg",
+   "gold": "1.03",
+   "compliant_loss": 0.2811513841152191,
+   "compliant_top1_ok": true,
+   "decide_loss": 8.808769226074219,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0012515903346811779,
+    "compliant": 0.2811513841152191,
+    "item_rest": 0.1264918128024016,
+    "item_decide": 8.808769226074219,
+    "result": 0.021144569402713385
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_kh_roof_photos_p001_02.jpg",
+   "gold": "1.03",
+   "compliant_loss": 0.25193580985069275,
+   "compliant_top1_ok": true,
+   "decide_loss": 6.454900741577148,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0024694811315061965,
+    "compliant": 0.25193580985069275,
+    "item_rest": 0.12372238361697804,
+    "item_decide": 6.454900741577148,
+    "result": 0.042470980964571935
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tc_roof_factory_p003_01.jpg",
+   "gold": "1.03",
+   "compliant_loss": 0.4740779399871826,
+   "compliant_top1_ok": true,
+   "decide_loss": 7.805147171020508,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.001594896322769854,
+    "compliant": 0.4740779399871826,
+    "item_rest": 0.16810701481450252,
+    "item_decide": 7.805147171020508,
+    "result": 0.021462378738033295
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_kh_roof_photos_p001_25.jpg",
+   "gold": "1.03",
+   "compliant_loss": 0.2811521887779236,
+   "compliant_top1_ok": true,
+   "decide_loss": 6.696691513061523,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.011561656245905204,
+    "compliant": 0.2811521887779236,
+    "item_rest": 0.13484687924632557,
+    "item_decide": 6.696691513061523,
+    "result": 0.03621170292790339
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tc_roof_factory_p003_01.jpg",
+   "gold": "1.03",
+   "compliant_loss": 0.4740779399871826,
+   "compliant_top1_ok": true,
+   "decide_loss": 7.805147171020508,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.001594896322769854,
+    "compliant": 0.4740779399871826,
+    "item_rest": 0.16810701481450252,
+    "item_decide": 7.805147171020508,
+    "result": 0.021462378738033295
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn66403d_sn2574749001184-1.jpg",
+   "gold": "1.08",
+   "compliant_loss": 0.5231237411499023,
+   "compliant_top1_ok": true,
+   "decide_loss": 1.185080885887146,
+   "decide_top1_ok": false,
+   "decide_guess": "2m+",
+   "mean": {
+    "struct": 0.005570090409441441,
+    "compliant": 0.5231237411499023,
+    "item_decide": 1.185080885887146,
+    "item_rest": 0.49716380554247197,
+    "result": 0.03251146824667168
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn65864d_sn2548035407-1.jpg",
+   "gold": "1.08",
+   "compliant_loss": 0.9740775227546692,
+   "compliant_top1_ok": false,
+   "decide_loss": 0.1430685967206955,
+   "decide_top1_ok": true,
+   "decide_guess": "1.08",
+   "mean": {
+    "struct": 0.012152357883615473,
+    "compliant": 0.9740775227546692,
+    "item_decide": 0.1430685967206955,
+    "item_rest": 0.49306636767866435,
+    "result": 0.07976402180773741
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_kh_drain_defects_p005_03.jpg",
+   "gold": "1.08",
+   "compliant_loss": 0.47409147024154663,
+   "compliant_top1_ok": true,
+   "decide_loss": 3.297825574874878,
+   "decide_top1_ok": false,
+   "decide_guess": "2m+",
+   "mean": {
+    "struct": 0.038503435732762076,
+    "compliant": 0.47409147024154663,
+    "item_decide": 3.297825574874878,
+    "item_rest": 0.45703589122669175,
+    "result": 0.033846710906410796
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_kh_drain_defects_p005_03.jpg",
+   "gold": "1.08",
+   "compliant_loss": 0.47409147024154663,
+   "compliant_top1_ok": true,
+   "decide_loss": 3.297825574874878,
+   "decide_top1_ok": false,
+   "decide_guess": "2m+",
+   "mean": {
+    "struct": 0.038503435732762076,
+    "compliant": 0.47409147024154663,
+    "item_decide": 3.297825574874878,
+    "item_rest": 0.45703589122669175,
+    "result": 0.033846710906410796
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn65864d_sn2548035407-1.jpg",
+   "gold": "1.08",
+   "compliant_loss": 0.9740775227546692,
+   "compliant_top1_ok": false,
+   "decide_loss": 0.1430685967206955,
+   "decide_top1_ok": true,
+   "decide_guess": "1.08",
+   "mean": {
+    "struct": 0.012152357883615473,
+    "compliant": 0.9740775227546692,
+    "item_decide": 0.1430685967206955,
+    "item_rest": 0.49306636767866435,
+    "result": 0.07976402180773741
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn68359d_sn26710289186-1.jpg",
+   "gold": "1.08",
+   "compliant_loss": 0.8259400129318237,
+   "compliant_top1_ok": false,
+   "decide_loss": 0.1155795305967331,
+   "decide_top1_ok": true,
+   "decide_guess": "1.08",
+   "mean": {
+    "struct": 0.0038013870759054194,
+    "compliant": 0.8259400129318237,
+    "item_decide": 0.1155795305967331,
+    "item_rest": 0.4570141472601196,
+    "result": 0.04966801256309087
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn66403d_sn2574749001184-1.jpg",
+   "gold": "1.08",
+   "compliant_loss": 0.5231237411499023,
+   "compliant_top1_ok": true,
+   "decide_loss": 1.185080885887146,
+   "decide_top1_ok": false,
+   "decide_guess": "2m+",
+   "mean": {
+    "struct": 0.005570090409441441,
+    "compliant": 0.5231237411499023,
+    "item_decide": 1.185080885887146,
+    "item_rest": 0.49716380554247197,
+    "result": 0.03251146824667168
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn68359d_sn26710289186-1.jpg",
+   "gold": "1.08",
+   "compliant_loss": 0.8259400129318237,
+   "compliant_top1_ok": false,
+   "decide_loss": 0.1155795305967331,
+   "decide_top1_ok": true,
+   "decide_guess": "1.08",
+   "mean": {
+    "struct": 0.0038013870759054194,
+    "compliant": 0.8259400129318237,
+    "item_decide": 0.1155795305967331,
+    "item_rest": 0.4570141472601196,
+    "result": 0.04966801256309087
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p049_6976.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.5231244564056396,
+   "compliant_top1_ok": true,
+   "decide_loss": 2.2661452293395996,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0003378978541993168,
+    "compliant": 0.5231244564056396,
+    "item_rest": 0.42984326202797735,
+    "item_decide": 2.2661452293395996,
+    "result": 0.01838128864051214
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tp_fall_prevent_p014_02.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.2254255712032318,
+   "compliant_top1_ok": true,
+   "decide_loss": 2.6082332134246826,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0005586911593849683,
+    "compliant": 0.2254255712032318,
+    "item_rest": 0.26994720070183104,
+    "item_decide": 2.6082332134246826,
+    "result": 0.006421082512815701
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn67374d_sn2620934132-1.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.10020830482244492,
+   "compliant_top1_ok": true,
+   "decide_loss": 4.04133415222168,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0016257257710074037,
+    "compliant": 0.10020830482244492,
+    "item_rest": 0.22615469257076803,
+    "item_decide": 4.04133415222168,
+    "result": 0.013461001286145802
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn66063d_sn255815721-1.jpg",
+   "gold": "1.04",
+   "compliant_loss": 2.4639408588409424,
+   "compliant_top1_ok": false,
+   "decide_loss": 2.9597349166870117,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0005444755402403226,
+    "compliant": 2.4639408588409424,
+    "item_rest": 0.31859919098708883,
+    "item_decide": 2.9597349166870117,
+    "result": 0.015038326712954131
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tc_wave_install_p004_01.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.5231238007545471,
+   "compliant_top1_ok": true,
+   "decide_loss": 2.1409122943878174,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.00047688413488305374,
+    "compliant": 0.5231238007545471,
+    "item_rest": 0.32609749186786036,
+    "item_decide": 2.1409122943878174,
+    "result": 0.026298881138245633
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_kh_drain_defects_p004_01.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.6326031684875488,
+   "compliant_top1_ok": true,
+   "decide_loss": 2.680907726287842,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0003516016715438121,
+    "compliant": 0.6326031684875488,
+    "item_rest": 0.33759579433395476,
+    "item_decide": 2.680907726287842,
+    "result": 0.000910636936737319
+   }
+  },
+  {
+   "split": "train",
+   "image": "ntpc_fall_p043_422.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.4287053942680359,
+   "compliant_top1_ok": true,
+   "decide_loss": 3.063593864440918,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.00035436261265905006,
+    "compliant": 0.4287053942680359,
+    "item_rest": 0.4089020986238978,
+    "item_decide": 3.063593864440918,
+    "result": 0.02553170366809354
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn67374d_sn2620934132-1.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.10020830482244492,
+   "compliant_top1_ok": true,
+   "decide_loss": 4.04133415222168,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0016257257710074037,
+    "compliant": 0.10020830482244492,
+    "item_rest": 0.22615469257076803,
+    "item_decide": 4.04133415222168,
+    "result": 0.013461001286145802
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn66063d_sn255815721-1.jpg",
+   "gold": "1.04",
+   "compliant_loss": 2.4639408588409424,
+   "compliant_top1_ok": false,
+   "decide_loss": 2.9597349166870117,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0005444755402403226,
+    "compliant": 2.4639408588409424,
+    "item_rest": 0.31859919098708883,
+    "item_decide": 2.9597349166870117,
+    "result": 0.015038326712954131
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn69571d_sn27208218253-1.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.17974644899368286,
+   "compliant_top1_ok": true,
+   "decide_loss": 2.5795915126800537,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0003888822987560856,
+    "compliant": 0.17974644899368286,
+    "item_rest": 0.2502105506834269,
+    "item_decide": 2.5795915126800537,
+    "result": 0.0583309869216464
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tp_fall_prevent_p014_01.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.5231243371963501,
+   "compliant_top1_ok": true,
+   "decide_loss": 2.535968780517578,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0009494599771752772,
+    "compliant": 0.5231243371963501,
+    "item_rest": 0.39293532412307286,
+    "item_decide": 2.535968780517578,
+    "result": 0.0017537312062358978
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_kh_drain_defects_p007_01.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.428705632686615,
+   "compliant_top1_ok": true,
+   "decide_loss": 1.9910862445831299,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.00021312188042878056,
+    "compliant": 0.428705632686615,
+    "item_rest": 0.3482208619301351,
+    "item_decide": 1.9910862445831299,
+    "result": 0.002169090257893913
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_manual_p031_016.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.22541624307632446,
+   "compliant_top1_ok": true,
+   "decide_loss": 3.3111538887023926,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.00029026091679856196,
+    "compliant": 0.22541624307632446,
+    "item_rest": 0.22337790618710565,
+    "item_decide": 3.3111538887023926,
+    "result": 0.018834603868526756
+   }
+  },
+  {
+   "split": "train",
+   "image": "ntpc_fall_p043_422.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.4287053942680359,
+   "compliant_top1_ok": true,
+   "decide_loss": 3.063593864440918,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.00035436261265905006,
+    "compliant": 0.4287053942680359,
+    "item_rest": 0.4089020986238978,
+    "item_decide": 3.063593864440918,
+    "result": 0.02553170366809354
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tc_wave_install_p004_02.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.6931511163711548,
+   "compliant_top1_ok": false,
+   "decide_loss": 2.464332342147827,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.00026812261042942335,
+    "compliant": 0.6931511163711548,
+    "item_rest": 0.30291826173322534,
+    "item_decide": 2.464332342147827,
+    "result": 0.010307838897119836
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn67551d_sn2627449000722-1.jpg",
+   "gold": "1.02",
+   "compliant_loss": 0.9740778803825378,
+   "compliant_top1_ok": false,
+   "decide_loss": 0.0033595096319913864,
+   "decide_top1_ok": true,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0005854881004800916,
+    "compliant": 0.9740778803825378,
+    "item_rest": 0.04804184582133075,
+    "item_decide": 0.0033595096319913864,
+    "result": 0.29019327799284766
+   }
+  },
+  {
+   "split": "train",
+   "image": "a_sn67551d_sn2627449000722-1.jpg",
+   "gold": "1.02",
+   "compliant_loss": 0.9740778803825378,
+   "compliant_top1_ok": false,
+   "decide_loss": 0.0033595096319913864,
+   "decide_top1_ok": true,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0005854881004800916,
+    "compliant": 0.9740778803825378,
+    "item_rest": 0.04804184582133075,
+    "item_decide": 0.0033595096319913864,
+    "result": 0.29019327799284766
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p076_7086.jpg",
+   "gold": "1.02",
+   "compliant_loss": 0.10020798444747925,
+   "compliant_top1_ok": true,
+   "decide_loss": 0.008568900637328625,
+   "decide_top1_ok": true,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0004277817161479902,
+    "compliant": 0.10020798444747925,
+    "item_rest": 0.0539527578232916,
+    "item_decide": 0.008568900637328625,
+    "result": 0.253097336836845
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p041_6960.jpg",
+   "gold": "1.02",
+   "compliant_loss": 0.5231240391731262,
+   "compliant_top1_ok": true,
+   "decide_loss": 0.002599909668788314,
+   "decide_top1_ok": true,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0003301413056197886,
+    "compliant": 0.5231240391731262,
+    "item_rest": 0.03353562836751204,
+    "item_decide": 0.002599909668788314,
+    "result": 0.3936330329085495
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p076_7086.jpg",
+   "gold": "1.02",
+   "compliant_loss": 0.10020798444747925,
+   "compliant_top1_ok": true,
+   "decide_loss": 0.008568900637328625,
+   "decide_top1_ok": true,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0004277817161479902,
+    "compliant": 0.10020798444747925,
+    "item_rest": 0.0539527578232916,
+    "item_decide": 0.008568900637328625,
+    "result": 0.253097336836845
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p041_6960.jpg",
+   "gold": "1.02",
+   "compliant_loss": 0.5231240391731262,
+   "compliant_top1_ok": true,
+   "decide_loss": 0.002599909668788314,
+   "decide_top1_ok": true,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0003301413056197886,
+    "compliant": 0.5231240391731262,
+    "item_rest": 0.03353562836751204,
+    "item_decide": 0.002599909668788314,
+    "result": 0.3936330329085495
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p055_7010.jpg",
+   "gold": "1.02",
+   "compliant_loss": 0.4740781784057617,
+   "compliant_top1_ok": true,
+   "decide_loss": 0.00843320693820715,
+   "decide_top1_ok": true,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.00014519783634151887,
+    "compliant": 0.4740781784057617,
+    "item_rest": 0.08185161431932346,
+    "item_decide": 0.00843320693820715,
+    "result": 0.520207271507773
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p055_7010.jpg",
+   "gold": "1.02",
+   "compliant_loss": 0.4740781784057617,
+   "compliant_top1_ok": true,
+   "decide_loss": 0.00843320693820715,
+   "decide_top1_ok": true,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.00014519783634151887,
+    "compliant": 0.4740781784057617,
+    "item_rest": 0.08185161431932346,
+    "item_decide": 0.00843320693820715,
+    "result": 0.520207271507773
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p045_6967.jpg",
+   "gold": "1.02",
+   "compliant_loss": 0.6931476593017578,
+   "compliant_top1_ok": false,
+   "decide_loss": 0.011066606268286705,
+   "decide_top1_ok": true,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.17033356809022215,
+    "compliant": 0.6931476593017578,
+    "item_rest": 0.049725484941366936,
+    "item_decide": 0.011066606268286705,
+    "result": 0.407152446408211
+   }
+  },
+  {
+   "split": "train",
+   "image": "kcg_hazard_p045_6967.jpg",
+   "gold": "1.02",
+   "compliant_loss": 0.6931476593017578,
+   "compliant_top1_ok": false,
+   "decide_loss": 0.011066606268286705,
+   "decide_top1_ok": true,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.17033356809022215,
+    "compliant": 0.6931476593017578,
+    "item_rest": 0.049725484941366936,
+    "item_decide": 0.011066606268286705,
+    "result": 0.407152446408211
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tp_fall_prevent_p040_01.jpg",
+   "gold": "2m+",
+   "compliant_loss": 0.42870640754699707,
+   "compliant_top1_ok": true,
+   "decide_loss": 12.314532279968262,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.41460501377534303,
+    "compliant": 0.42870640754699707,
+    "item_rest": 0.004411132521568106,
+    "item_decide": 12.314532279968262,
+    "result": 2.278978268457767
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tp_fall_prevent_p040_01.jpg",
+   "gold": "2m+",
+   "compliant_loss": 0.42870640754699707,
+   "compliant_top1_ok": true,
+   "decide_loss": 12.314532279968262,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.41460501377534303,
+    "compliant": 0.42870640754699707,
+    "item_rest": 0.004411132521568106,
+    "item_decide": 12.314532279968262,
+    "result": 2.278978268457767
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tp_fall_prevent_p025_02.jpg",
+   "gold": "1.06",
+   "compliant_loss": 0.34844550490379333,
+   "compliant_top1_ok": true,
+   "decide_loss": 2.002567768096924,
+   "decide_top1_ok": false,
+   "decide_guess": "2m+",
+   "mean": {
+    "struct": 0.05871740322248639,
+    "compliant": 0.34844550490379333,
+    "item_decide": 2.002567768096924,
+    "item_rest": 0.5710690405530272,
+    "result": 0.6224329476586377
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tp_fall_prevent_p028_01.jpg",
+   "gold": "1.06",
+   "compliant_loss": 0.16022512316703796,
+   "compliant_top1_ok": true,
+   "decide_loss": 0.3456794023513794,
+   "decide_top1_ok": true,
+   "decide_guess": "1.06",
+   "mean": {
+    "struct": 0.1360067280715415,
+    "compliant": 0.16022512316703796,
+    "item_decide": 0.3456794023513794,
+    "item_rest": 0.4873016308709642,
+    "result": 0.5229177304988236
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tp_fall_prevent_p025_02.jpg",
+   "gold": "1.06",
+   "compliant_loss": 0.34844550490379333,
+   "compliant_top1_ok": true,
+   "decide_loss": 2.002567768096924,
+   "decide_top1_ok": false,
+   "decide_guess": "2m+",
+   "mean": {
+    "struct": 0.05871740322248639,
+    "compliant": 0.34844550490379333,
+    "item_decide": 2.002567768096924,
+    "item_rest": 0.5710690405530272,
+    "result": 0.6224329476586377
+   }
+  },
+  {
+   "split": "train",
+   "image": "gov_tp_fall_prevent_p028_01.jpg",
+   "gold": "1.06",
+   "compliant_loss": 0.16022512316703796,
+   "compliant_top1_ok": true,
+   "decide_loss": 0.3456794023513794,
+   "decide_top1_ok": true,
+   "decide_guess": "1.06",
+   "mean": {
+    "struct": 0.1360067280715415,
+    "compliant": 0.16022512316703796,
+    "item_decide": 0.3456794023513794,
+    "item_rest": 0.4873016308709642,
+    "result": 0.5229177304988236
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn65327d_sn2519739001156-1.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.08894021809101105,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 0.00026396103157821926,
+    "compliant": 0.08894021809101105
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn65667d_sn2538069000876-1.jpg",
+   "gold": "合規",
+   "compliant_loss": 1.2234456539154053,
+   "compliant_top1_ok": false,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 2.7418012172751737e-06,
+    "compliant": 1.2234456539154053
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn66061d_sn255807722-1.jpg",
+   "gold": "1.04",
+   "compliant_loss": 1.2234495878219604,
+   "compliant_top1_ok": false,
+   "decide_loss": 4.665829181671143,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0009859795157562228,
+    "compliant": 1.2234495878219604,
+    "item_rest": 0.5500308002154005,
+    "item_decide": 4.665829181671143,
+    "result": 0.3242607355632572
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn66459d_sn2578169000596-1.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.12692931294441223,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 7.81464437851456e-06,
+    "compliant": 0.12692931294441223
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn67016d_sn2598859001152-2.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.1002090647816658,
+   "compliant_top1_ok": true,
+   "decide_loss": 5.341426849365234,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.07511156563476086,
+    "compliant": 0.1002090647816658,
+    "item_rest": 0.01595984461117439,
+    "item_decide": 5.341426849365234,
+    "result": 0.2732933281233902
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn67016d_sn2598859001155-3.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.3484460115432739,
+   "compliant_top1_ok": true,
+   "decide_loss": 5.998858451843262,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0010699385239954198,
+    "compliant": 0.3484460115432739,
+    "item_rest": 0.003213384820824672,
+    "item_decide": 5.998858451843262,
+    "result": 0.2974174914140279
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn67016d_sn2598859001159-1.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.11282522231340408,
+   "compliant_top1_ok": true,
+   "decide_loss": 6.205434799194336,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0010348566443620182,
+    "compliant": 0.11282522231340408,
+    "item_rest": 0.012383963961781319,
+    "item_decide": 6.205434799194336,
+    "result": 0.4544032007855164
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn67178d_sn26096589219-1.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.4287016689777374,
+   "compliant_top1_ok": true,
+   "decide_loss": 4.602981090545654,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.00037940252467944587,
+    "compliant": 0.4287016689777374,
+    "item_rest": 0.0051399575465040925,
+    "item_decide": 4.602981090545654,
+    "result": 0.23197812431782142
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn67357d_sn26197971219-1.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.6325996518135071,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 0.0009890914514522188,
+    "compliant": 0.6325996518135071
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn67357d_sn26198071213-1.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.6931474208831787,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 0.001507122371486326,
+    "compliant": 0.6931474208831787
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn67523d_sn2626759001144-1.jpg",
+   "gold": "1.01",
+   "compliant_loss": 2.0176758766174316,
+   "compliant_top1_ok": false,
+   "decide_loss": 4.75156307220459,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.002952047270822236,
+    "compliant": 2.0176758766174316,
+    "item_rest": 0.009147586779988615,
+    "item_decide": 4.75156307220459,
+    "result": 0.3103258489970113
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn68018d_sn265530110212-1.jpg",
+   "gold": "1.04",
+   "compliant_loss": 0.3132639229297638,
+   "compliant_top1_ok": true,
+   "decide_loss": 3.123488664627075,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0002508876367587713,
+    "compliant": 0.3132639229297638,
+    "item_rest": 0.48719161628370483,
+    "item_decide": 3.123488664627075,
+    "result": 0.0011853489529585204
+   }
+  },
+  {
+   "split": "val",
+   "image": "a_sn68654d_sn2683329001362-1.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.3484446704387665,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 1.4967350933956268e-06,
+    "compliant": 0.3484446704387665
+   }
+  },
+  {
+   "split": "val",
+   "image": "gov_kh_drain_defects_p001_02.jpg",
+   "gold": "1.08",
+   "compliant_loss": 0.10020766407251358,
+   "compliant_top1_ok": true,
+   "decide_loss": 11.687914848327637,
+   "decide_top1_ok": false,
+   "decide_guess": "2m+",
+   "mean": {
+    "struct": 0.0322390199079826,
+    "compliant": 0.10020766407251358,
+    "item_decide": 11.687914848327637,
+    "item_rest": 0.6945391089010224,
+    "result": 0.055278286930047216
+   }
+  },
+  {
+   "split": "val",
+   "image": "gov_kh_drain_defects_p002_01.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.474077433347702,
+   "compliant_top1_ok": true,
+   "decide_loss": 4.832376480102539,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.00046921658071615485,
+    "compliant": 0.474077433347702,
+    "item_rest": 0.02554533548328486,
+    "item_decide": 4.832376480102539,
+    "result": 0.007532295926119139
+   }
+  },
+  {
+   "split": "val",
+   "image": "gov_kh_drain_defects_p002_03.jpg",
+   "gold": "1.04",
+   "compliant_loss": 1.2234456539154053,
+   "compliant_top1_ok": false,
+   "decide_loss": 3.1083855628967285,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0053186106183784115,
+    "compliant": 1.2234456539154053,
+    "item_rest": 0.38741560946585213,
+    "item_decide": 3.1083855628967285,
+    "result": 0.0030667372497532597
+   }
+  },
+  {
+   "split": "val",
+   "image": "gov_kh_guardrail_check_p005_02.jpg",
+   "gold": "合規",
+   "compliant_loss": 1.0537019968032837,
+   "compliant_top1_ok": false,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 2.375995908702559e-05,
+    "compliant": 1.0537019968032837
+   }
+  },
+  {
+   "split": "val",
+   "image": "gov_tc_roof_repair_p002_01.jpg",
+   "gold": "1.03",
+   "compliant_loss": 0.12693120539188385,
+   "compliant_top1_ok": true,
+   "decide_loss": 8.504205703735352,
+   "decide_top1_ok": false,
+   "decide_guess": "1.01",
+   "mean": {
+    "struct": 0.0012124346167436467,
+    "compliant": 0.12693120539188385,
+    "item_rest": 0.12428947119264701,
+    "item_decide": 8.504205703735352,
+    "result": 0.027323194917698856
+   }
+  },
+  {
+   "split": "val",
+   "image": "kcg_hazard_p008_6853.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.8981250524520874,
+   "compliant_top1_ok": false,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 1.2225067166582448e-05,
+    "compliant": 0.8981250524520874
+   }
+  },
+  {
+   "split": "val",
+   "image": "kcg_hazard_p009_6854.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.3868732154369354,
+   "compliant_top1_ok": true,
+   "decide_loss": 6.720048904418945,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.01479748775320644,
+    "compliant": 0.3868732154369354,
+    "item_rest": 0.0015163347349016476,
+    "item_decide": 6.720048904418945,
+    "result": 0.05395297785856183
+   }
+  },
+  {
+   "split": "val",
+   "image": "kcg_hazard_p011_6859.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.5231253504753113,
+   "compliant_top1_ok": true,
+   "decide_loss": 5.6460161209106445,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0005654434017267186,
+    "compliant": 0.5231253504753113,
+    "item_rest": 0.02095567956069999,
+    "item_decide": 5.6460161209106445,
+    "result": 0.3535440870682228
+   }
+  },
+  {
+   "split": "val",
+   "image": "kcg_hazard_p021_6909.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.17976048588752747,
+   "compliant_top1_ok": true,
+   "decide_loss": 5.543151378631592,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0008628915914275442,
+    "compliant": 0.17976048588752747,
+    "item_rest": 0.008130109385166673,
+    "item_decide": 5.543151378631592,
+    "result": 0.016865573671365243
+   }
+  },
+  {
+   "split": "val",
+   "image": "kcg_hazard_p023_6911.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.6325995922088623,
+   "compliant_top1_ok": true,
+   "decide_loss": 2.2900314331054688,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0024195891824088595,
+    "compliant": 0.6325995922088623,
+    "item_rest": 0.005570425178575533,
+    "item_decide": 2.2900314331054688,
+    "result": 0.0197332734988474
+   }
+  },
+  {
+   "split": "val",
+   "image": "kcg_hazard_p052_6994.jpg",
+   "gold": "合規",
+   "compliant_loss": 1.3132638931274414,
+   "compliant_top1_ok": false,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 1.9960063430820203e-05,
+    "compliant": 1.3132638931274414
+   }
+  },
+  {
+   "split": "val",
+   "image": "kcg_hazard_p062_7045.jpg",
+   "gold": "1.02",
+   "compliant_loss": 0.4287012815475464,
+   "compliant_top1_ok": true,
+   "decide_loss": 0.12190837413072586,
+   "decide_top1_ok": true,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.00041510245005582647,
+    "compliant": 0.4287012815475464,
+    "item_rest": 0.04241139317915987,
+    "item_decide": 0.12190837413072586,
+    "result": 0.5396294779126833
+   }
+  },
+  {
+   "split": "val",
+   "image": "kcg_hazard_p078_7099.jpg",
+   "gold": "1.01",
+   "compliant_loss": 0.38687416911125183,
+   "compliant_top1_ok": true,
+   "decide_loss": 4.914045333862305,
+   "decide_top1_ok": false,
+   "decide_guess": "1.02",
+   "mean": {
+    "struct": 0.0009887961161625628,
+    "compliant": 0.38687416911125183,
+    "item_rest": 0.006600956572809125,
+    "item_decide": 4.914045333862305,
+    "result": 0.02919701545703919
+   }
+  },
+  {
+   "split": "val",
+   "image": "kcg_trench_p019_036.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.4287012815475464,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 0.0008530967024663975,
+    "compliant": 0.4287012815475464
+   }
+  },
+  {
+   "split": "val",
+   "image": "kcg_trench_p019_037.jpg",
+   "gold": "合規",
+   "compliant_loss": 0.5231243371963501,
+   "compliant_top1_ok": true,
+   "decide_loss": null,
+   "decide_top1_ok": null,
+   "decide_guess": null,
+   "mean": {
+    "struct": 2.8875006389878563e-06,
+    "compliant": 0.5231243371963501
+   }
+  }
+ ]
+}

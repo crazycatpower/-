@@ -1,0 +1,1490 @@
+[
+ {
+  "id": 1,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL415_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL415_jpg.rf.4555e7e35d69b363776617acf535d96b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL415_jpg.rf.4555e7e35d69b363776617acf535d96b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 2,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL362_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL362_jpg.rf.f4dedc987dd101e5cbc08ba4c2e89880.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL362_jpg.rf.f4dedc987dd101e5cbc08ba4c2e89880.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 3,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234243_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234243_jpg.rf.7706f85a042ec2ea53a6c6b2eb0cb004.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234243_jpg.rf.7706f85a042ec2ea53a6c6b2eb0cb004.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 4,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234183_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/valid/images/20220906_165234183_jpg.rf.7986933558b6f4f88bcafb686ed5dc72.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/valid/labels/20220906_165234183_jpg.rf.7986933558b6f4f88bcafb686ed5dc72.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 5,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL330_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL330_jpg.rf.032ab5c80dc9925769becb2f4e843ecf.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL330_jpg.rf.032ab5c80dc9925769becb2f4e843ecf.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 6,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL399_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL399_jpg.rf.2083c11f2cfe0e35c2a07213673809f0.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL399_jpg.rf.2083c11f2cfe0e35c2a07213673809f0.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 7,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL004_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL004_jpg.rf.8d9c3798810124fe6cf336fee3dd2aa1.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL004_jpg.rf.8d9c3798810124fe6cf336fee3dd2aa1.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 8,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234173_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234173_jpg.rf.9f452c4b7f7df75982f92892004bb20b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234173_jpg.rf.9f452c4b7f7df75982f92892004bb20b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 9,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL412_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL412_jpg.rf.363bb8abc1581baa22741b7be074ec91.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL412_jpg.rf.363bb8abc1581baa22741b7be074ec91.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 10,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL403_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL403_jpg.rf.4d2babf5fcb9d9942451d9109d5ca773.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL403_jpg.rf.4d2babf5fcb9d9942451d9109d5ca773.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 11,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL373_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL373_jpg.rf.da0d3d50f9382c028595bd477a8d0f06.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL373_jpg.rf.da0d3d50f9382c028595bd477a8d0f06.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 12,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL314_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL314_jpg.rf.28f03134dedd6587520d6d9126f3769d.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL314_jpg.rf.28f03134dedd6587520d6d9126f3769d.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 13,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234248_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234248_jpg.rf.724a38ffcbca2f9a7b73f7ba904a5cfb.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234248_jpg.rf.724a38ffcbca2f9a7b73f7ba904a5cfb.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 14,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL416_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL416_jpg.rf.adabda6d870acf879d8ca090c19781bc.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL416_jpg.rf.adabda6d870acf879d8ca090c19781bc.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 15,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234186_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234186_jpg.rf.f0cf84eae074f1dbedd20212db8f97b7.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234186_jpg.rf.f0cf84eae074f1dbedd20212db8f97b7.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 16,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL322_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL322_jpg.rf.66ac0cc6156e5da6f3c976f1fa7015ad.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL322_jpg.rf.66ac0cc6156e5da6f3c976f1fa7015ad.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 17,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL000_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL000_jpg.rf.ce732f11415449b354961c9f8860ab90.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL000_jpg.rf.ce732f11415449b354961c9f8860ab90.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 18,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234214_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234214_jpg.rf.1a902a12cad4c130225f580009c35f05.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234214_jpg.rf.1a902a12cad4c130225f580009c35f05.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 19,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234179_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234179_jpg.rf.6df9f605e13aeacac3dc6aa12c5c904e.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234179_jpg.rf.6df9f605e13aeacac3dc6aa12c5c904e.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 20,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234182_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/valid/images/20220906_165234182_jpg.rf.01b7ebc3661d5975ae4835c6e634f74a.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/valid/labels/20220906_165234182_jpg.rf.01b7ebc3661d5975ae4835c6e634f74a.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 21,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234187_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/valid/images/20220906_165234187_jpg.rf.082f30e0b4471e745c88e274d197ed74.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/valid/labels/20220906_165234187_jpg.rf.082f30e0b4471e745c88e274d197ed74.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 22,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL347_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL347_jpg.rf.0b7e227773f7461765911a4032d50ff4.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL347_jpg.rf.0b7e227773f7461765911a4032d50ff4.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 23,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234247_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234247_jpg.rf.4baead5489f662ae71fcb816c26d821c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234247_jpg.rf.4baead5489f662ae71fcb816c26d821c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 24,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL376_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL376_jpg.rf.c19a7b65ebfba4d95dda23015fe89eda.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL376_jpg.rf.c19a7b65ebfba4d95dda23015fe89eda.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 25,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL364_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL364_jpg.rf.0cfcda321023f3cb7f451a167593a5d5.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL364_jpg.rf.0cfcda321023f3cb7f451a167593a5d5.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 26,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234215_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234215_jpg.rf.6fa11dbd05e4be23410f46cab36d3ae9.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234215_jpg.rf.6fa11dbd05e4be23410f46cab36d3ae9.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 27,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL317_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/valid/images/mISSING-GUARDRAIL317_jpg.rf.6c36520577460618f8f7e0decbfe1a0c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/valid/labels/mISSING-GUARDRAIL317_jpg.rf.6c36520577460618f8f7e0decbfe1a0c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 28,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234184_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234184_jpg.rf.39d8187992a3a415ae2e898f43c8a81a.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234184_jpg.rf.39d8187992a3a415ae2e898f43c8a81a.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 29,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234216_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234216_jpg.rf.73988a180981ac7b21fc851579528106.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234216_jpg.rf.73988a180981ac7b21fc851579528106.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 30,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234213_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234213_jpg.rf.cd658d7c1987a7f42c96bc746c05c33a.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234213_jpg.rf.cd658d7c1987a7f42c96bc746c05c33a.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 31,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234174_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234174_jpg.rf.767d52ffd87c96f2b97cd71377f436b1.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234174_jpg.rf.767d52ffd87c96f2b97cd71377f436b1.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 32,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234172_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234172_jpg.rf.c090a37098ff9e82a9ae2faaba76c87f.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234172_jpg.rf.c090a37098ff9e82a9ae2faaba76c87f.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 33,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234175_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234175_jpg.rf.d3af606d8a9e5a95f9632c4b0ed1a7c4.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234175_jpg.rf.d3af606d8a9e5a95f9632c4b0ed1a7c4.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 34,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL374_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL374_jpg.rf.8a20b973f6f04418562b6eac41faeb4b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL374_jpg.rf.8a20b973f6f04418562b6eac41faeb4b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 35,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL414_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL414_jpg.rf.d7d24b6faa392b44ffc83dc0c95ab2ce.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL414_jpg.rf.d7d24b6faa392b44ffc83dc0c95ab2ce.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 36,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234242_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234242_jpg.rf.5477e64516dbfe44f841dbdc142e7238.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234242_jpg.rf.5477e64516dbfe44f841dbdc142e7238.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 37,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL324_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL324_jpg.rf.a29b142b4096080fac4075d813ff923b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL324_jpg.rf.a29b142b4096080fac4075d813ff923b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 38,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL385_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL385_jpg.rf.39db94d3703329869b70ea5877d5aa49.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL385_jpg.rf.39db94d3703329869b70ea5877d5aa49.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 39,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234185_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234185_jpg.rf.836db43806f6b2535d8766ed887cb4a1.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234185_jpg.rf.836db43806f6b2535d8766ed887cb4a1.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 40,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234206_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234206_jpg.rf.bc1f11738b1e25ff990f23105c225427.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234206_jpg.rf.bc1f11738b1e25ff990f23105c225427.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 41,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL413_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL413_jpg.rf.c7d00b8711e8e53b55d2e2d630eecd04.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL413_jpg.rf.c7d00b8711e8e53b55d2e2d630eecd04.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 42,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234210_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234210_jpg.rf.de7da50e86b14d14c50fc89a04f26a4a.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234210_jpg.rf.de7da50e86b14d14c50fc89a04f26a4a.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 43,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL417_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL417_jpg.rf.8128318fc311fb400569c5b78dea9cdb.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL417_jpg.rf.8128318fc311fb400569c5b78dea9cdb.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 44,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234293_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234293_jpg.rf.b1f0e094e81009822fc590aabcc61cbb.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234293_jpg.rf.b1f0e094e81009822fc590aabcc61cbb.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 45,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234244_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234244_jpg.rf.cfb54098fdcbf5cd879ac85462f34501.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234244_jpg.rf.cfb54098fdcbf5cd879ac85462f34501.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 46,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234207_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234207_jpg.rf.df17321ca99d0419dcd459a1fb234618.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234207_jpg.rf.df17321ca99d0419dcd459a1fb234618.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 47,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL323_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL323_jpg.rf.f1dafd755379ee9136ee3125af9db162.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL323_jpg.rf.f1dafd755379ee9136ee3125af9db162.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 48,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234176_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234176_jpg.rf.a9501802f77e02039e13fa1734d6db2e.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234176_jpg.rf.a9501802f77e02039e13fa1734d6db2e.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 49,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL327_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/valid/images/mISSING-GUARDRAIL327_jpg.rf.77873defc75ff8c57b81f657fa201ff8.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/valid/labels/mISSING-GUARDRAIL327_jpg.rf.77873defc75ff8c57b81f657fa201ff8.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 50,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL384_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/valid/images/mISSING-GUARDRAIL384_jpg.rf.f93b1da63370f69266782e0b5b37887b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/valid/labels/mISSING-GUARDRAIL384_jpg.rf.f93b1da63370f69266782e0b5b37887b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 51,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234205_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234205_jpg.rf.d2849e958f1de069490c2e6d69de38bd.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234205_jpg.rf.d2849e958f1de069490c2e6d69de38bd.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 52,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234181_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234181_jpg.rf.0d47264cf6a59fb98cb97945aaf47014.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234181_jpg.rf.0d47264cf6a59fb98cb97945aaf47014.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 53,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL404_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL404_jpg.rf.2da730780ca47f60511bbaf0c93763e1.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL404_jpg.rf.2da730780ca47f60511bbaf0c93763e1.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 54,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL375_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL375_jpg.rf.5a1c03387ae63fb3b94dba8403dbfa4d.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL375_jpg.rf.5a1c03387ae63fb3b94dba8403dbfa4d.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 55,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL402_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL402_jpg.rf.1c7cbc250c80e087cb3024e8457e2808.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL402_jpg.rf.1c7cbc250c80e087cb3024e8457e2808.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 56,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234254_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234254_jpg.rf.f6a3be16f55cd7d4b7873cec6e97310a.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234254_jpg.rf.f6a3be16f55cd7d4b7873cec6e97310a.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 57,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234188_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234188_jpg.rf.ae1ce4182af6ae2eff8d70fcb8c21802.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234188_jpg.rf.ae1ce4182af6ae2eff8d70fcb8c21802.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 58,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL411_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL411_jpg.rf.b3e11d3e8f123058366e6d16d0ff2d40.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL411_jpg.rf.b3e11d3e8f123058366e6d16d0ff2d40.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 59,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL313_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL313_jpg.rf.05f36275cf4aa16895efbba68243c64a.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL313_jpg.rf.05f36275cf4aa16895efbba68243c64a.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 60,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234178_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234178_jpg.rf.67817f13ee5a4861d07faa048e93797d.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234178_jpg.rf.67817f13ee5a4861d07faa048e93797d.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 61,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL331_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/valid/images/mISSING-GUARDRAIL331_jpg.rf.eb9bfaa119d191bc35acf47317882299.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/valid/labels/mISSING-GUARDRAIL331_jpg.rf.eb9bfaa119d191bc35acf47317882299.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 62,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234180_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234180_jpg.rf.1264ef0aac143b7b2d775c0eb049a495.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234180_jpg.rf.1264ef0aac143b7b2d775c0eb049a495.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 63,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234204_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234204_jpg.rf.d691fae8bb91f2366787a0991e9bc09c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234204_jpg.rf.d691fae8bb91f2366787a0991e9bc09c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 64,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234203_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234203_jpg.rf.8e7cda0c4415c98eb652e9f79ed6838e.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234203_jpg.rf.8e7cda0c4415c98eb652e9f79ed6838e.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 65,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL400_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL400_jpg.rf.9d43be2ee6bd75281a7e7de05fc3cfa2.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL400_jpg.rf.9d43be2ee6bd75281a7e7de05fc3cfa2.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 66,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234241_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234241_jpg.rf.f0d43c414f1ba0f3402c260fa520b120.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234241_jpg.rf.f0d43c414f1ba0f3402c260fa520b120.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 67,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL325_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/valid/images/mISSING-GUARDRAIL325_jpg.rf.96edea41f41011568b91d2590229a5bb.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/valid/labels/mISSING-GUARDRAIL325_jpg.rf.96edea41f41011568b91d2590229a5bb.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 68,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL388_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL388_jpg.rf.8d8ade7c098647f0b4d88810b1d8bf3e.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL388_jpg.rf.8d8ade7c098647f0b4d88810b1d8bf3e.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 69,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL304_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL304_jpg.rf.bd0b578fa46c37b9e01bcdf3ec5ffc1c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL304_jpg.rf.bd0b578fa46c37b9e01bcdf3ec5ffc1c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 70,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL361_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL361_jpg.rf.099b6d3f34bb71433698c2c4f23c878b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL361_jpg.rf.099b6d3f34bb71433698c2c4f23c878b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 71,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL389_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL389_jpg.rf.f2ff53b791c10ec766ab529233b5eb07.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL389_jpg.rf.f2ff53b791c10ec766ab529233b5eb07.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 72,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL401_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL401_jpg.rf.49cc5273bfd25b97580687c08a45f151.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL401_jpg.rf.49cc5273bfd25b97580687c08a45f151.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 73,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234249_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234249_jpg.rf.75f0a87026c9d68b21f49fa53b579aa3.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234249_jpg.rf.75f0a87026c9d68b21f49fa53b579aa3.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 74,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "20220906_165234177_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/20220906_165234177_jpg.rf.c2bbf5b4f417d281020b370b990854ca.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/20220906_165234177_jpg.rf.c2bbf5b4f417d281020b370b990854ca.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 75,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL363_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL363_jpg.rf.c7b1b3ebadc15bd2287c11b67dca82d9.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL363_jpg.rf.c7b1b3ebadc15bd2287c11b67dca82d9.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 76,
+  "dataset": "rf_mobscaf",
+  "cls": "Missing Guardrail",
+  "base": "mISSING-GUARDRAIL341_jpg",
+  "image": "external_data/fall_prevention_sources/rf_mobscaf/train/images/mISSING-GUARDRAIL341_jpg.rf.44c93dcca7b00d3cfba16b3a8470a5f9.jpg",
+  "label": "external_data/fall_prevention_sources/rf_mobscaf/train/labels/mISSING-GUARDRAIL341_jpg.rf.44c93dcca7b00d3cfba16b3a8470a5f9.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 77,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_059_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_059_jpg.rf.893a91e4eb26e92ce1e481e448f2e676.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_059_jpg.rf.893a91e4eb26e92ce1e481e448f2e676.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 78,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_209_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_209_jpg.rf.718d2600639e2eea067eed0d34842f5e.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_209_jpg.rf.718d2600639e2eea067eed0d34842f5e.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 79,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_009_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_009_jpg.rf.10558e1a4d1621410f745de4edca7473.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_009_jpg.rf.10558e1a4d1621410f745de4edca7473.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 80,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_129_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_129_jpg.rf.d5f6398d7f5fa730d995a0ea326ace88.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_129_jpg.rf.d5f6398d7f5fa730d995a0ea326ace88.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 81,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_107_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_107_jpg.rf.430c842ce9ec8f3ec50c1e2f2ddaff8d.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_107_jpg.rf.430c842ce9ec8f3ec50c1e2f2ddaff8d.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 82,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_097_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_097_jpg.rf.81bd727d781d11de7e6ef89f28b34869.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_097_jpg.rf.81bd727d781d11de7e6ef89f28b34869.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 83,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_062_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_062_jpg.rf.731c59fd7a3e1c6beab6b5d167da6304.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_062_jpg.rf.731c59fd7a3e1c6beab6b5d167da6304.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 84,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_206_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_206_jpg.rf.6f8b8b8020734176648e60a3a91f33b0.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_206_jpg.rf.6f8b8b8020734176648e60a3a91f33b0.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 85,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_157_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_157_jpg.rf.36577147e33ee10df1ed2a023d567c65.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_157_jpg.rf.36577147e33ee10df1ed2a023d567c65.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 86,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_076_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_076_jpg.rf.816144018756969284006c2f6a9364f5.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_076_jpg.rf.816144018756969284006c2f6a9364f5.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 87,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_191_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_191_jpg.rf.07e71b0d6a7a2a480283de9d9b0d34e3.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_191_jpg.rf.07e71b0d6a7a2a480283de9d9b0d34e3.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 88,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_122_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_122_jpg.rf.0d6eee6fdbe1205de133bbc9c775d40f.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_122_jpg.rf.0d6eee6fdbe1205de133bbc9c775d40f.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 89,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_174_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/test/images/ladder_174_jpg.rf.624650cc6875de5b5b37fe795a713830.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/test/labels/ladder_174_jpg.rf.624650cc6875de5b5b37fe795a713830.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 90,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_192_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/valid/images/ladder_192_jpg.rf.ffba9700b49af9b6c8ad74ead6178b72.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/valid/labels/ladder_192_jpg.rf.ffba9700b49af9b6c8ad74ead6178b72.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 91,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_195_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_195_jpg.rf.69a51d5b24536636ac7bb5207dc5f146.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_195_jpg.rf.69a51d5b24536636ac7bb5207dc5f146.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 92,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_035_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_035_jpg.rf.d7a8c4ba8700bbe12d32cb1f7da10ba2.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_035_jpg.rf.d7a8c4ba8700bbe12d32cb1f7da10ba2.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 93,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_081_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_081_jpg.rf.71873d34ec1a1bbf4ada41a53dec00f3.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_081_jpg.rf.71873d34ec1a1bbf4ada41a53dec00f3.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 94,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_103_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_103_jpg.rf.28cd86833225c9a3f8240bdb7403a33b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_103_jpg.rf.28cd86833225c9a3f8240bdb7403a33b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 95,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_019_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_019_jpg.rf.b61caa6bce141afe31c06834c5f67a86.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_019_jpg.rf.b61caa6bce141afe31c06834c5f67a86.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 96,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_120_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_120_jpg.rf.39f9825ed23242c5a6b63bddf2599554.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_120_jpg.rf.39f9825ed23242c5a6b63bddf2599554.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 97,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_056_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_056_jpg.rf.d1741c1700a38524fe6ffa6f3619b5cf.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_056_jpg.rf.d1741c1700a38524fe6ffa6f3619b5cf.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 98,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_094_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_094_jpg.rf.f314e019e26edc7b5e1f0f2390515201.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_094_jpg.rf.f314e019e26edc7b5e1f0f2390515201.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 99,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_170_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/test/images/ladder_170_jpg.rf.bdf62c639cd95d760004667c22c5990c.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/test/labels/ladder_170_jpg.rf.bdf62c639cd95d760004667c22c5990c.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 100,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_225_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_225_jpg.rf.bc54b0771c66eacce0b91ca839cd7639.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_225_jpg.rf.bc54b0771c66eacce0b91ca839cd7639.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 101,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_090_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_090_jpg.rf.9fa35957385e765aa1fd49125161d3ee.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_090_jpg.rf.9fa35957385e765aa1fd49125161d3ee.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 102,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_096_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_096_jpg.rf.10c03739167bffec94ebcbb387d3ffa4.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_096_jpg.rf.10c03739167bffec94ebcbb387d3ffa4.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 103,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_022_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_022_jpg.rf.50f16b89d1cc2384b0e2f3d8ba954a30.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_022_jpg.rf.50f16b89d1cc2384b0e2f3d8ba954a30.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 104,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_218_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_218_jpg.rf.efc7f33ff563f442b5b58f592b3ba18d.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_218_jpg.rf.efc7f33ff563f442b5b58f592b3ba18d.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 105,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_064_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_064_jpg.rf.56eb75d2fe45c412ceb285f357a9ca50.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_064_jpg.rf.56eb75d2fe45c412ceb285f357a9ca50.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 106,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_136_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_136_jpg.rf.f6235a08d95241fdea02fbb6b6d704b0.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_136_jpg.rf.f6235a08d95241fdea02fbb6b6d704b0.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 107,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_008_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_008_jpg.rf.543885d28a4ef7070039ab59532f47c6.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_008_jpg.rf.543885d28a4ef7070039ab59532f47c6.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 108,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_100_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_100_jpg.rf.1d716162c200b52e1ced83c07308fb2d.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_100_jpg.rf.1d716162c200b52e1ced83c07308fb2d.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 109,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_200_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_200_jpg.rf.0545c3302af46a056900e6d94aa530e3.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_200_jpg.rf.0545c3302af46a056900e6d94aa530e3.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 110,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_028_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_028_jpg.rf.24828efd593250f948784216774eac00.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_028_jpg.rf.24828efd593250f948784216774eac00.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 111,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_101_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_101_jpg.rf.55ab08673aa4b5fba09218c024de7ef5.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_101_jpg.rf.55ab08673aa4b5fba09218c024de7ef5.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 112,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_155_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/valid/images/ladder_155_jpg.rf.7c68c5917e2a64c080a618c8e2a13e1b.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/valid/labels/ladder_155_jpg.rf.7c68c5917e2a64c080a618c8e2a13e1b.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 113,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_161_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/test/images/ladder_161_jpg.rf.baf3675556b6070be16533854d3f5995.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/test/labels/ladder_161_jpg.rf.baf3675556b6070be16533854d3f5995.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 114,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_166_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/valid/images/ladder_166_jpg.rf.22c82f7e8cf72763dd0d0ba4e24177c1.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/valid/labels/ladder_166_jpg.rf.22c82f7e8cf72763dd0d0ba4e24177c1.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 115,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_164_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_164_jpg.rf.7f8424026da8804b1ae4c97bb47af860.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_164_jpg.rf.7f8424026da8804b1ae4c97bb47af860.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 116,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_088_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_088_jpg.rf.2a5332963541930c7dbf861f91f2bfbb.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_088_jpg.rf.2a5332963541930c7dbf861f91f2bfbb.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 117,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_042_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_042_jpg.rf.8112db625eb16af66bc52eaa3f1b5396.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_042_jpg.rf.8112db625eb16af66bc52eaa3f1b5396.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 118,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_014_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_014_jpg.rf.f606653f90319cf0b8fa2806d6338cb3.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_014_jpg.rf.f606653f90319cf0b8fa2806d6338cb3.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 119,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_083_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_083_jpg.rf.f65bfe98d06e772eedf90704b5c0ae0d.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_083_jpg.rf.f65bfe98d06e772eedf90704b5c0ae0d.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 120,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_168_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_168_jpg.rf.903c378bbe28b6cd9b3887ae842c498a.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_168_jpg.rf.903c378bbe28b6cd9b3887ae842c498a.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 121,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_110_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/test/images/ladder_110_jpg.rf.22a2eb2f046a2a7045639c2181de63a7.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/test/labels/ladder_110_jpg.rf.22a2eb2f046a2a7045639c2181de63a7.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 122,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_111_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_111_jpg.rf.77e5558356c2c1a28ed56bb1e118fce2.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_111_jpg.rf.77e5558356c2c1a28ed56bb1e118fce2.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 123,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_214_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_214_jpg.rf.717377d587cf144d882e0a2674a04448.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_214_jpg.rf.717377d587cf144d882e0a2674a04448.txt",
+  "size": [
+   640,
+   640
+  ]
+ },
+ {
+  "id": 124,
+  "dataset": "rf_ladder",
+  "cls": "ladder_unsafe",
+  "base": "ladder_075_jpg",
+  "image": "external_data/fall_prevention_sources/rf_ladder/train/images/ladder_075_jpg.rf.3438b448e7dd17ba3c088ca5d1bd6345.jpg",
+  "label": "external_data/fall_prevention_sources/rf_ladder/train/labels/ladder_075_jpg.rf.3438b448e7dd17ba3c088ca5d1bd6345.txt",
+  "size": [
+   640,
+   640
+  ]
+ }
+]

@@ -1,0 +1,418 @@
+{
+ "adapter": "gemma4-e2b-audit-lora-v12/checkpoint-50",
+ "yolo": "stored",
+ "summary": {
+  "val": {
+   "n": 28,
+   "errors": 0,
+   "tp": 0,
+   "tn": 11,
+   "fp": 0,
+   "fn": 17,
+   "accuracy": 0.3929,
+   "accuracy_strict": 0.3929,
+   "precision": 0,
+   "recall": 0.0,
+   "f1": 0,
+   "item_precision": 0,
+   "item_recall": 0.0,
+   "item_f1": 0,
+   "exact_match": 0.3929,
+   "item_precision_strict": 0,
+   "item_recall_strict": 0.0,
+   "item_f1_strict": 0,
+   "exact_match_strict": 0.3929
+  }
+ },
+ "per_item_recall(hit,total)": {
+  "於高差2公尺以上之工作場所邊緣及開口部分": [
+   0,
+   11
+  ],
+  "於高差超過1.5公尺以上之場所作業": [
+   0,
+   3
+  ],
+  "護欄高度未符合安全規定(具有高度90公分以上之上欄杆、高度在35公分以上，55公分以下之中間欄杆、腳趾板)": [
+   0,
+   1
+  ],
+  "於石綿板、鐵皮板、瓦、木板、茅草、塑膠等易踏穿材料構築之屋頂從事作業時": [
+   0,
+   1
+  ],
+  "於高差2公尺以上之處所進行作業時": [
+   0,
+   1
+  ]
+ },
+ "item_confusion": {
+  "1.01": {
+   "無": 11
+  },
+  "1.02": {
+   "無": 1
+  },
+  "1.03": {
+   "無": 1
+  },
+  "1.04": {
+   "無": 3
+  },
+  "1.08": {
+   "無": 1
+  },
+  "合規": {
+   "無": 11
+  }
+ },
+ "result_scores": {
+  "item_hit": 0,
+  "result_exact": 0,
+  "result_exact_rate": null
+ },
+ "rows": [
+  {
+   "image": "a_sn65327d_sn2519739001156-1.jpg",
+   "source": "real",
+   "gt_violation": false,
+   "pred_violation": false,
+   "status": "TN",
+   "gt_items": [],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": true, \"findings\": []}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn65667d_sn2538069000876-1.jpg",
+   "source": "real",
+   "gt_violation": false,
+   "pred_violation": false,
+   "status": "TN",
+   "gt_items": [],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": true, \"findings\": []}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn66061d_sn255807722-1.jpg",
+   "source": "real",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差超過1.5公尺以上之場所作業"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差超過1.5公尺以上之場所作業\", \"result\": \"未設置符合規定之安全上下設備\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn66459d_sn2578169000596-1.jpg",
+   "source": "real",
+   "gt_violation": false,
+   "pred_violation": false,
+   "status": "TN",
+   "gt_items": [],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": true, \"findings\": []}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn67016d_sn2598859001152-2.jpg",
+   "source": "real",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之工作場所邊緣及開口部分"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之工作場所邊緣及開口部分，\", \"result\": \"未設置符合規定之護欄、護蓋、安全網\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn67016d_sn2598859001155-3.jpg",
+   "source": "real",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之工作場所邊緣及開口部分"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之工作場所邊緣及開口部分，\", \"result\": \"未設置符合規定之護欄、護蓋、安全網\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn67016d_sn2598859001159-1.jpg",
+   "source": "real",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之工作場所邊緣及開口部分"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之工作場所邊緣及開口部分，\", \"result\": \"未設置符合規定之護欄、護蓋、安全網\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn67178d_sn26096589219-1.jpg",
+   "source": "real",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之工作場所邊緣及開口部分"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之工作場所邊緣及開口部分，\", \"result\": \"未配掛安全帶之防墜設施\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn67357d_sn26197971219-1.jpg",
+   "source": "real",
+   "gt_violation": false,
+   "pred_violation": false,
+   "status": "TN",
+   "gt_items": [],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": true, \"findings\": []}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn67357d_sn26198071213-1.jpg",
+   "source": "real",
+   "gt_violation": false,
+   "pred_violation": false,
+   "status": "TN",
+   "gt_items": [],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": true, \"findings\": []}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn67523d_sn2626759001144-1.jpg",
+   "source": "real",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之工作場所邊緣及開口部分"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之工作場所邊緣及開口部分，\", \"result\": \"未設置符合規定之護欄、護蓋、安全網\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn68018d_sn265530110212-1.jpg",
+   "source": "real",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差超過1.5公尺以上之場所作業"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差超過1.5公尺以上之場所作業\", \"result\": \"未設置符合規定之安全上下設備\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "a_sn68654d_sn2683329001362-1.jpg",
+   "source": "real",
+   "gt_violation": false,
+   "pred_violation": false,
+   "status": "TN",
+   "gt_items": [],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": true, \"findings\": []}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "gov_kh_drain_defects_p001_02.jpg",
+   "source": "ext2",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "護欄高度未符合安全規定(具有高度90公分以上之上欄杆、高度在35公分以上，55公分以下之中間欄杆、腳趾板)"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"護欄高度未符合安全規定(具有高度90公分以上之上欄杆、高度在35公分以上，55公分以下之中間欄杆、腳趾板)\", \"result\": \"護欄高度未符合安全規定\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "gov_kh_drain_defects_p002_01.jpg",
+   "source": "ext2",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之工作場所邊緣及開口部分"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之工作場所邊緣及開口部分，\", \"result\": \"未設置符合規定之護欄、護蓋、安全網\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "gov_kh_drain_defects_p002_03.jpg",
+   "source": "ext2",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差超過1.5公尺以上之場所作業"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差超過1.5公尺以上之場所作業\", \"result\": \"未設置符合規定之安全上下設備\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "gov_kh_guardrail_check_p005_02.jpg",
+   "source": "ext2",
+   "gt_violation": false,
+   "pred_violation": false,
+   "status": "TN",
+   "gt_items": [],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": true, \"findings\": []}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "gov_tc_roof_repair_p002_01.jpg",
+   "source": "ext2",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於石綿板、鐵皮板、瓦、木板、茅草、塑膠等易踏穿材料構築之屋頂從事作業時"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於石綿板、鐵皮板、瓦、木板、茅草、塑膠等易踏穿材料構築之屋頂從事作業時\", \"result\": \"未裝設安全網或配掛安全帶\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "kcg_hazard_p008_6853.jpg",
+   "source": "ext",
+   "gt_violation": false,
+   "pred_violation": false,
+   "status": "TN",
+   "gt_items": [],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": true, \"findings\": []}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "kcg_hazard_p009_6854.jpg",
+   "source": "ext",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之工作場所邊緣及開口部分"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之工作場所邊緣及開口部分，\", \"result\": \"未設置符合規定之護欄、護蓋、安全網\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "kcg_hazard_p011_6859.jpg",
+   "source": "ext",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之工作場所邊緣及開口部分"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之工作場所邊緣及開口部分，\", \"result\": \"未設置符合規定之護欄、護蓋、安全網\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "kcg_hazard_p021_6909.jpg",
+   "source": "ext",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之工作場所邊緣及開口部分"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之工作場所邊緣及開口部分，\", \"result\": \"未設置符合規定之護欄、護蓋、安全網\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "kcg_hazard_p023_6911.jpg",
+   "source": "ext",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之工作場所邊緣及開口部分"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之工作場所邊緣及開口部分，\", \"result\": \"未設置符合規定之護欄、護蓋、安全網\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "kcg_hazard_p052_6994.jpg",
+   "source": "ext",
+   "gt_violation": false,
+   "pred_violation": false,
+   "status": "TN",
+   "gt_items": [],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": true, \"findings\": []}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "kcg_hazard_p062_7045.jpg",
+   "source": "ext",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之處所進行作業時"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之處所進行作業時\", \"result\": \"未採取張掛安全網或配掛安全帶之設施\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "kcg_hazard_p078_7099.jpg",
+   "source": "ext",
+   "gt_violation": true,
+   "pred_violation": false,
+   "status": "FN",
+   "gt_items": [
+    "於高差2公尺以上之工作場所邊緣及開口部分"
+   ],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": false, \"findings\": [{\"item\": \"於高差2公尺以上之工作場所邊緣及開口部分，\", \"result\": \"未設置符合規定之護欄、護蓋、安全網\"}]}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "kcg_trench_p019_036.jpg",
+   "source": "ext",
+   "gt_violation": false,
+   "pred_violation": false,
+   "status": "TN",
+   "gt_items": [],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": true, \"findings\": []}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  },
+  {
+   "image": "kcg_trench_p019_037.jpg",
+   "source": "ext",
+   "gt_violation": false,
+   "pred_violation": false,
+   "status": "TN",
+   "gt_items": [],
+   "pred_items": [],
+   "gt_response": "{\"compliant\": true, \"findings\": []}",
+   "output": "{\"compliant\": true, \"findings\": []}"
+  }
+ ]
+}

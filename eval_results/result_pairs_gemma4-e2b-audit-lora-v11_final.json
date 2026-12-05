@@ -1,0 +1,82 @@
+[
+ {
+  "image": "a_sn67016d_sn2598859001152-2.jpg",
+  "image_path": "uploads/UploadImg/a_sn67016d_sn2598859001152-2.jpg",
+  "item_code": "1.01",
+  "item": "於高差2公尺以上之工作場所邊緣及開口部分",
+  "A": "未設置符合規定之護欄、護蓋、安全網",
+  "B": "未配掛安全帶之防墜設施",
+  "_A_is": "gold",
+  "verdict": null
+ },
+ {
+  "image": "a_sn67016d_sn2598859001155-3.jpg",
+  "image_path": "uploads/UploadImg/a_sn67016d_sn2598859001155-3.jpg",
+  "item_code": "1.01",
+  "item": "於高差2公尺以上之工作場所邊緣及開口部分",
+  "A": "未設置符合規定之護欄、護蓋、安全網",
+  "B": "未設置符合規定之護欄、護蓋、安全網",
+  "_A_is": "gold",
+  "verdict": null
+ },
+ {
+  "image": "a_sn67178d_sn26096589219-1.jpg",
+  "image_path": "uploads/UploadImg/a_sn67178d_sn26096589219-1.jpg",
+  "item_code": "1.01",
+  "item": "於高差2公尺以上之工作場所邊緣及開口部分",
+  "A": "未配掛安全帶之防墜設施",
+  "B": "未配掛安全帶之防墜設施",
+  "_A_is": "pred",
+  "verdict": null
+ },
+ {
+  "image": "a_sn67523d_sn2626759001144-1.jpg",
+  "image_path": "uploads/UploadImg/a_sn67523d_sn2626759001144-1.jpg",
+  "item_code": "1.01",
+  "item": "於高差2公尺以上之工作場所邊緣及開口部分",
+  "A": "未配掛安全帶之防墜設施",
+  "B": "未設置符合規定之護欄、護蓋、安全網",
+  "_A_is": "pred",
+  "verdict": null
+ },
+ {
+  "image": "kcg_hazard_p009_6854.jpg",
+  "image_path": "external_data/ext_images/kcg_hazard_p009_6854.jpg",
+  "item_code": "1.01",
+  "item": "於高差2公尺以上之工作場所邊緣及開口部分",
+  "A": "未設置符合規定之護欄、護蓋、安全網",
+  "B": "未設置符合規定之護欄、護蓋、安全網",
+  "_A_is": "gold",
+  "verdict": null
+ },
+ {
+  "image": "kcg_hazard_p011_6859.jpg",
+  "image_path": "external_data/ext_images/kcg_hazard_p011_6859.jpg",
+  "item_code": "1.01",
+  "item": "於高差2公尺以上之工作場所邊緣及開口部分",
+  "A": "未配掛安全帶之防墜設施",
+  "B": "未設置符合規定之護欄、護蓋、安全網",
+  "_A_is": "pred",
+  "verdict": null
+ },
+ {
+  "image": "kcg_hazard_p021_6909.jpg",
+  "image_path": "external_data/ext_images/kcg_hazard_p021_6909.jpg",
+  "item_code": "1.01",
+  "item": "於高差2公尺以上之工作場所邊緣及開口部分",
+  "A": "未設置符合規定之護欄、護蓋、安全網",
+  "B": "未設置符合規定之護欄、護蓋、安全網",
+  "_A_is": "gold",
+  "verdict": null
+ },
+ {
+  "image": "kcg_hazard_p078_7099.jpg",
+  "image_path": "external_data/ext_images/kcg_hazard_p078_7099.jpg",
+  "item_code": "1.01",
+  "item": "於高差2公尺以上之工作場所邊緣及開口部分",
+  "A": "未設置符合規定之護欄、護蓋、安全網",
+  "B": "未設置符合規定之護欄、護蓋、安全網",
+  "_A_is": "pred",
+  "verdict": null
+ }
+]
